@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loanratesfinder.com/sitemap.xml
